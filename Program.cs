@@ -24,20 +24,20 @@
 //     Console.WriteLine("Пенсионер");
 // }
 
-int age = 16;
-double height = 1.4;
-bool flag = false;
-if (age >= 14 && height >= 1.5)
-{
-    Console.WriteLine("Можно кататься");
-}else if(height <= 1.5 && flag == true)
-{
-    Console.WriteLine("Можно кататься");
-}
-else
-{
-    Console.WriteLine("Пока нельзя");
-}
+// int age = 16;
+// double height = 1.4;
+// bool flag = false;
+// if (age >= 14 && height >= 1.5)
+// {
+//     Console.WriteLine("Можно кататься");
+// }else if(height <= 1.5 && flag == true)
+// {
+//     Console.WriteLine("Можно кататься");
+// }
+// else
+// {
+//     Console.WriteLine("Пока нельзя");
+// }
 
 // //Задача Г
 // Console.Write("Введите год: ");
@@ -66,3 +66,48 @@ else
 // .ToList();
 // Console.WriteLine($"Задачи: №{assigned[0]} и №{assigned[1]}");
 
+// Вариант 6
+// Console.Write("Введите количество баллов: ");
+// double point = double.Parse(Console.ReadLine());
+
+// if (point < 0 || point > 100)
+// {
+//     Console.WriteLine("Неверное значение");
+// }else if (point >= 90)
+// {
+//     Console.WriteLine("Отлично");
+// }else if (point >= 75)
+// {
+//     Console.WriteLine("Хорошо");
+// }else if (point >= 60)
+// {
+//     Console.WriteLine("Удовлетворительно");
+// }else
+// {
+//     Console.WriteLine("Неудовлетворительно");
+// }
+
+//Вариант 9
+// Console.WriteLine("Добро пожаловать в игру «Камень, Ножницы, Бумага»");
+// Console.Write("Игрок 1, введите (К, Н, Б): ");
+// string player1 = Console.ReadLine();
+
+// Console.Write("Игрок 2, введите (К, Н, Б): ");
+// string player2 = Console.ReadLine();
+
+// if (player1 == player2)
+// {
+//     Console.WriteLine("Ничья!");
+// }
+// else if ((player1 == "К" && player2 == "Н") ||(player1 == "Н" && player2 == "Б") || (player1 == "Б" && player2 == "К"))
+// {
+//     Console.WriteLine("Игрок 1 победил!");
+// }
+// else if ((player2 == "К" && player1 == "Н") || (player2 == "Н" && player1 == "Б") || (player2 == "Б" && player1 == "К"))
+// {
+//     Console.WriteLine("Игрок 2 победил!");
+// }
+// else
+// {
+//     Console.WriteLine("Ошибка: нужно ввести только К, Н или Б.");
+// }
